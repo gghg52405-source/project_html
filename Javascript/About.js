@@ -39,7 +39,7 @@ document.addEventListener("DOMContentLoaded", function(){
 document.addEventListener("DOMContentLoaded" , function(){
     const button = document.querySelector('.onclick5');
     button.addEventListener('click',function(){
-        window.location.href = 'Home.html';
+        window.location.href = 'index.html';
     });
 });
 
@@ -47,7 +47,7 @@ document.addEventListener("DOMContentLoaded" , function(){
 document.addEventListener("DOMContentLoaded", function(){
     const button = document.querySelector('.onclick6');
     button.addEventListener('click', function(){
-        window.location.href = 'page.html';
+        window.location.href = 'Page.html';
     });
 });
 
